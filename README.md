@@ -8,7 +8,7 @@
 <p align="center">
   <!-- TODO: keep the links you want, delete the rest -->
   <a href="mailto:prakhargvp@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/prakhargvp/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <!-- <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a> -->
 </p>
 
@@ -34,36 +34,24 @@ platforms, and developer tooling — owning the full stack from data model to UI
 
 ## ⭐ Featured Projects
 
-> <!-- TODO: add a live demo/repo link to each. A clickable demo is the single
-> most persuasive thing on this page — prioritise adding those URLs. -->
+### 👩‍💻 ScriptGuru Interns Portal — <a href="https://intern.scriptgurudigitalsolutions.com">Live ↗</a>
+Intern onboarding and task-lifecycle management portal — assignments, tracking,
+and workflow for a real digital-solutions team.
+**Stack:** React · Node · AI
+
+### 🏆 ScriptGuru Hackathon Portal — <a href="https://hacks.scriptgurudigitalsolutions.com">Live ↗</a>
+Platform to host and manage hackathons end to end — registrations, submissions,
+and judging.
+**Stack:** React · Node · AI
 
 ### 🛒 DropHero — AI content engine for e-commerce
 Turns Facebook ad data into AI-generated content and pushes it straight to
 Shopify & Meta. Full SaaS: ingestion → AI generation → publishing.
-**Stack:** Laravel · React · AI &nbsp;|&nbsp; 🔗 _[Live demo — add link]_
+**Stack:** Laravel · React · AI &nbsp;|&nbsp; 🔗 _demo on request_
 
 ### 🎓 Bodhya — AI learning & assessment platform
 Adaptive learning and auto-assessment platform powered by AI.
-**Stack:** Laravel · React · AI &nbsp;|&nbsp; 🔗 _[Live demo — add link]_
-
-### 🧠 ScriptGuru — Developer Intelligence
-Multi-provider AI app that gives developers actionable intelligence on their code.
-**Stack:** FastAPI · React · multi-provider AI &nbsp;|&nbsp; 🔗 _[Live demo — add link]_
-
-## 🤝 Open Source Contributions
-
-Merged contributions to popular open-source projects:
-
-<!-- TODO: replace with your actual merged PR links. Delete any you can't verify. -->
-- [thedevdojo/voyager](https://github.com/thedevdojo/voyager) — _describe your PR + link it_
-- [always-open/laravel-totem](https://github.com/always-open/laravel-totem) — _describe your PR + link it_
-
-## 📊 GitHub Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prakhargvp&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhargvp&layout=compact&hide_border=true" alt="Top languages">
-</p>
+**Stack:** Laravel · React · AI &nbsp;|&nbsp; 🔗 _demo on request_
 
 ---
 
