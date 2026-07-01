@@ -55,4 +55,4 @@ Adaptive learning and auto-assessment platform powered by AI.
 
 ---
 
-<p align="center"><i>Open to freelance projects and full-time roles — reach out via email above.</i></p>
+<p align="center"><i>Founder @ ScriptGuru Digital Solutions — building AI-powered products for startups and teams. Let's build something → email above.</i></p>
